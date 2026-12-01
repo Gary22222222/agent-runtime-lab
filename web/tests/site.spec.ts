@@ -1,5 +1,21 @@
 import { expect, test } from "@playwright/test";
 
+test("switches languages and keeps the selected scenario and filter", async ({ page }) => {
+  await page.goto("/");
+  await page.getByLabel("Scenario").selectOption("approval");
+  await page.getByLabel("Event type").selectOption("approval");
+  await page.getByRole("button", { name: "Switch to Chinese" }).click();
+  await expect(page.locator("html")).toHaveAttribute("lang", "zh-CN");
+  await expect(page.getByRole("heading", { name: "轨迹浏览器" })).toBeVisible();
+  await expect(page.getByLabel("场景")).toHaveValue("approval");
+  await expect(page.getByLabel("事件类型")).toHaveValue("approval");
+  await expect(page.getByText("请求已被拒绝。")).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole("heading", { name: "轨迹浏览器" })).toBeVisible();
+  await page.getByRole("button", { name: "Switch to English" }).click();
+  await expect(page.getByRole("heading", { name: "Trace explorer" })).toBeVisible();
+});
+
 test("compares policy runs and downloads an offline replay", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { name: "Trace explorer" })).toBeVisible();
