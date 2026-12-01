@@ -42,12 +42,14 @@ dataset. The cases are included for reproducibility and can be inspected.
 - Have two independent readers locate a failure, identify the fix, and obtain
   the matching replay in under three minutes without guidance. Keep their
   feedback with the release evidence.
-- Save the actual live report as `release-evidence/live-report.json` and the
+- Save the actual live report as `release-evidence/live-report.json`, the
+  matching per-case journal as `release-evidence/runs.jsonl`, and the
   anonymized walkthrough records as `release-evidence/readers.json`.
   Each reader record has `participant`, `independent`, `seconds`,
   `identified_failure`, `explained_fix`, and `obtained_replay` fields.
   The last three are booleans. Run `uv run python tools/verify_release.py`
-  before tagging. The Pages workflow checks the same evidence.
+  before tagging. The Pages workflow checks the same evidence and recomputes
+  the pass counts from the journal.
 - Audit tracked content and Git history. Publish only distributable sources
   and synthetic data. Keep the private coursework history separate.
 - Tag the verified source and dispatch the Pages workflow on that tag. To roll
