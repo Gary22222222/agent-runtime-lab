@@ -2,16 +2,11 @@ import { expect, test } from "@playwright/test";
 
 test("switches languages and keeps the selected scenario and filter", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "Original coursework tests" })).toBeVisible();
-  await expect(page.getByText(/294\/294 passed/)).toBeVisible();
   await page.getByLabel("Scenario").selectOption("approval");
   await page.getByLabel("Event type").selectOption("approval");
   await page.getByRole("button", { name: "Switch to Chinese" }).click();
   await expect(page.locator("html")).toHaveAttribute("lang", "zh-CN");
   await expect(page.getByRole("heading", { name: "轨迹浏览器" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "原作业测试" })).toBeVisible();
-  await page.getByText("按功能查看作业测试覆盖", { exact: true }).click();
-  await expect(page.getByRole("row", { name: "邮件优先级 25/25 1" })).toBeVisible();
   await expect(page.getByLabel("场景")).toHaveValue("approval");
   await expect(page.getByLabel("事件类型")).toHaveValue("approval");
   await expect(page.getByText("请求已被拒绝。")).toBeVisible();

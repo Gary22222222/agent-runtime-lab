@@ -1,6 +1,5 @@
 import "./style.css";
 import { chinese, staticCopy } from "./copy";
-import { courseEvaluation } from "./course-evaluation";
 
 type Event = {
   sequence: number; turn: number; kind: string; status?: string; tool?: string;
@@ -147,8 +146,7 @@ function evaluationView(data: Evaluation): void {
     <th scope="col">${t("Model calls")}</th><th scope="col">${t("Tool calls")}</th><th scope="col">${t("Median")}</th></tr></thead>
     <tbody>${rows}</tbody></table></div>
     <details><summary>${t("Per-task results and trace downloads")}</summary><ul>${tasks}</ul></details>
-    <p><a href="${escape(dataUrl("evaluation/report.json"))}">${t("Download full evaluation report")}</a></p>
-    ${courseEvaluation(isChinese)}`;
+    <p><a href="${escape(dataUrl("evaluation/report.json"))}">${t("Download full evaluation report")}</a></p>`;
 }
 
 let evaluationData: Evaluation | undefined;
