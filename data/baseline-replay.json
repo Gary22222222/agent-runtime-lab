@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "tools": [
+    {
+      "name": "read_doc",
+      "description": "read_doc",
+      "read_only": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "doc_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "doc_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "request": "What limit applies on 2026-08-01?",
+  "replies": [
+    "[[CALL]]{\"name\":\"read_doc\",\"input\":{\"doc_id\":\"base\"}}[[/CALL]]",
+    "800 credits [base]."
+  ],
+  "observations": [
+    {
+      "name": "read_doc",
+      "args": {
+        "doc_id": "base"
+      },
+      "content": "Limit: 800 credits."
+    }
+  ],
+  "expected": {
+    "status": "done",
+    "answer": "800 credits [base].",
+    "calls": [
+      {
+        "name": "read_doc",
+        "args": {
+          "doc_id": "base"
+        }
+      }
+    ],
+    "outcomes": [
+      "ok"
+    ]
+  }
+}

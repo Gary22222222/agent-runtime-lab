@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "run_id": "2d3ee1a685744ee2bc12dc9f68a2935a",
+  "task": "memory",
+  "configuration": {
+    "model": "recorded",
+    "cache": "off",
+    "mode": "auto",
+    "context_budget": 16000,
+    "token_budget": 400000,
+    "max_turns": 20,
+    "allow_flat_calls": true
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "turn": 1,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.022499996703118086,
+      "context_tokens": 439,
+      "reply_tokens": 20,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 2,
+      "turn": 1,
+      "kind": "tool",
+      "tool": "remember",
+      "status": "ok",
+      "duration_ms": 3.492899995762855,
+      "error_code": null
+    },
+    {
+      "sequence": 3,
+      "turn": 2,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.02239999594166875,
+      "context_tokens": 482,
+      "reply_tokens": 18,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 4,
+      "turn": 2,
+      "kind": "tool",
+      "tool": "recall",
+      "status": "ok",
+      "duration_ms": 2.6701000169850886,
+      "error_code": null
+    },
+    {
+      "sequence": 5,
+      "turn": 3,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.005700014298781753,
+      "context_tokens": 522,
+      "reply_tokens": 6,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 6,
+      "turn": 3,
+      "kind": "finish",
+      "status": "done"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "run_id": "2ccf3c36fb1c4e4c89fcab27ee0b3b6e",
+  "task": "protocol",
+  "configuration": {
+    "model": "recorded",
+    "cache": "off",
+    "mode": "auto",
+    "context_budget": 16000,
+    "token_budget": 400000,
+    "max_turns": 20,
+    "allow_flat_calls": true
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "turn": 1,
+      "kind": "model",
+      "status": "invalid",
+      "duration_ms": 0.0329999893438071,
+      "context_tokens": 364,
+      "reply_tokens": 9,
+      "error_code": "invalid_tool_protocol",
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 2,
+      "turn": 2,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.014999997802078724,
+      "context_tokens": 398,
+      "reply_tokens": 13,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 3,
+      "turn": 2,
+      "kind": "tool",
+      "tool": "lookup",
+      "status": "ok",
+      "duration_ms": 2.9473999748006463,
+      "error_code": null,
+      "related_failure": 1
+    },
+    {
+      "sequence": 4,
+      "turn": 3,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.008000002708286047,
+      "context_tokens": 428,
+      "reply_tokens": 5,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 5,
+      "turn": 3,
+      "kind": "finish",
+      "status": "done"
+    }
+  ]
+}

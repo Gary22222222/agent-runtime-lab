@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "run_id": "a082f20de14c4d67aa2c26c57f55c9b3",
+  "task": "memory-1",
+  "configuration": {
+    "model": "scripted",
+    "cache": "disabled",
+    "commit": "027f6e35a2b68d0414f0bb5e66928f576e024711",
+    "split": "dev",
+    "category": "memory",
+    "variant": "enabled",
+    "provider_cost": null,
+    "mode": "auto",
+    "context_budget": 16000,
+    "token_budget": 400000,
+    "max_turns": 20,
+    "allow_flat_calls": true
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "turn": 1,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.04040001658722758,
+      "context_tokens": 369,
+      "reply_tokens": 25,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 2,
+      "turn": 1,
+      "kind": "tool",
+      "tool": "remember",
+      "status": "ok",
+      "duration_ms": 7.302499987417832,
+      "error_code": null
+    },
+    {
+      "sequence": 3,
+      "turn": 2,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.0337999954354018,
+      "context_tokens": 449,
+      "reply_tokens": 25,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 4,
+      "turn": 2,
+      "kind": "tool",
+      "tool": "remember",
+      "status": "ok",
+      "duration_ms": 20.274999988032505,
+      "error_code": null
+    },
+    {
+      "sequence": 5,
+      "turn": 3,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.0137000170070678,
+      "context_tokens": 497,
+      "reply_tokens": 2,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 6,
+      "turn": 3,
+      "kind": "finish",
+      "status": "done"
+    },
+    {
+      "sequence": 7,
+      "turn": 4,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.025299988919869065,
+      "context_tokens": 398,
+      "reply_tokens": 19,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 8,
+      "turn": 4,
+      "kind": "tool",
+      "tool": "recall",
+      "status": "ok",
+      "duration_ms": 4.0206999983638525,
+      "error_code": null
+    },
+    {
+      "sequence": 9,
+      "turn": 5,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.009400013368576765,
+      "context_tokens": 450,
+      "reply_tokens": 3,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 10,
+      "turn": 5,
+      "kind": "finish",
+      "status": "done"
+    }
+  ]
+}

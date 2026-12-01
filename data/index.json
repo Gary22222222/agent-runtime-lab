@@ -1,0 +1,43 @@
+[
+  {
+    "id": "revision",
+    "title": "Policy revision",
+    "description": "The same allowance question, evaluated with revision links disabled and enabled.",
+    "replay": "replay-revision.json",
+    "trace": "revision.json",
+    "answer": "620 credits [update].",
+    "comparison": "revision-baseline.json",
+    "baselineAnswer": "800 credits [base].",
+    "baselineReplay": "baseline-replay.json"
+  },
+  {
+    "id": "protocol",
+    "title": "Tool protocol recovery",
+    "description": "The runtime rejects a truncated reply and accepts a valid retry.",
+    "replay": "replay-protocol.json",
+    "trace": "protocol.json",
+    "answer": "Beacon was found.",
+    "comparison": null,
+    "baselineAnswer": null
+  },
+  {
+    "id": "approval",
+    "title": "Approval denied",
+    "description": "The user refuses a proposed action. No tool side effect occurs.",
+    "replay": "replay-approval.json",
+    "trace": "approval.json",
+    "answer": "The request was declined.",
+    "comparison": null,
+    "baselineAnswer": null
+  },
+  {
+    "id": "memory",
+    "title": "Persistent memory",
+    "description": "The recorded model writes and retrieves a synthetic reference code.",
+    "replay": "replay-memory.json",
+    "trace": "memory.json",
+    "answer": "Current code: LIME-82.",
+    "comparison": null,
+    "baselineAnswer": null
+  }
+]

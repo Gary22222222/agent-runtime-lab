@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "run_id": "febad8d9c6884e0893c6c8765e82b358",
+  "task": "approval-1",
+  "configuration": {
+    "model": "scripted",
+    "cache": "disabled",
+    "commit": "027f6e35a2b68d0414f0bb5e66928f576e024711",
+    "split": "dev",
+    "category": "approval",
+    "variant": "enabled",
+    "provider_cost": null,
+    "mode": "confirm",
+    "context_budget": 16000,
+    "token_budget": 400000,
+    "max_turns": 20,
+    "allow_flat_calls": true
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "turn": 1,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.01999997766688466,
+      "context_tokens": 367,
+      "reply_tokens": 18,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 2,
+      "turn": 1,
+      "kind": "approval",
+      "tool": "write_note",
+      "status": "denied"
+    },
+    {
+      "sequence": 3,
+      "turn": 1,
+      "kind": "tool",
+      "tool": "write_note",
+      "status": "denied",
+      "duration_ms": 1.7878000217024237,
+      "error_code": null
+    },
+    {
+      "sequence": 4,
+      "turn": 2,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.007199996616691351,
+      "context_tokens": 410,
+      "reply_tokens": 7,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 5,
+      "turn": 2,
+      "kind": "finish",
+      "status": "done"
+    }
+  ]
+}

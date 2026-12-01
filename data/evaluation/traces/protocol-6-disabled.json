@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "run_id": "9d5a9d6f11614a31bf2e549a7328397a",
+  "task": "protocol-6",
+  "configuration": {
+    "model": "scripted",
+    "cache": "disabled",
+    "commit": "027f6e35a2b68d0414f0bb5e66928f576e024711",
+    "split": "heldout",
+    "category": "protocol",
+    "variant": "disabled",
+    "provider_cost": null,
+    "mode": "auto",
+    "context_budget": 16000,
+    "token_budget": 400000,
+    "max_turns": 20,
+    "allow_flat_calls": false
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "turn": 1,
+      "kind": "model",
+      "status": "invalid",
+      "duration_ms": 0.016200006939470768,
+      "context_tokens": 364,
+      "reply_tokens": 33,
+      "error_code": "invalid_tool_protocol",
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 2,
+      "turn": 2,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.0050000089686363935,
+      "context_tokens": 421,
+      "reply_tokens": 5,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 3,
+      "turn": 2,
+      "kind": "finish",
+      "status": "done"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "run_id": "bfd30054d0684926bd83ec528670814c",
+  "task": "protocol-1",
+  "configuration": {
+    "model": "scripted",
+    "cache": "disabled",
+    "commit": "027f6e35a2b68d0414f0bb5e66928f576e024711",
+    "split": "dev",
+    "category": "protocol",
+    "variant": "enabled",
+    "provider_cost": null,
+    "mode": "auto",
+    "context_budget": 16000,
+    "token_budget": 400000,
+    "max_turns": 20,
+    "allow_flat_calls": true
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "turn": 1,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.025699991965666413,
+      "context_tokens": 364,
+      "reply_tokens": 13,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 2,
+      "turn": 1,
+      "kind": "tool",
+      "tool": "lookup",
+      "status": "ok",
+      "duration_ms": 4.35740000102669,
+      "error_code": null
+    },
+    {
+      "sequence": 3,
+      "turn": 2,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.04959999932907522,
+      "context_tokens": 396,
+      "reply_tokens": 4,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 4,
+      "turn": 2,
+      "kind": "finish",
+      "status": "done"
+    }
+  ]
+}

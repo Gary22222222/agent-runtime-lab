@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "run_id": "d8b20ce42f384475bf92ca755d007615",
+  "task": "revision-4",
+  "configuration": {
+    "model": "scripted",
+    "cache": "disabled",
+    "commit": "027f6e35a2b68d0414f0bb5e66928f576e024711",
+    "split": "dev",
+    "category": "revision",
+    "variant": "enabled",
+    "provider_cost": null,
+    "mode": "auto",
+    "context_budget": 16000,
+    "token_budget": 400000,
+    "max_turns": 20,
+    "allow_flat_calls": true
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "turn": 1,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.03840000135824084,
+      "context_tokens": 371,
+      "reply_tokens": 17,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 2,
+      "turn": 1,
+      "kind": "tool",
+      "tool": "read_doc",
+      "status": "ok",
+      "duration_ms": 2.9811999993398786,
+      "error_code": null
+    },
+    {
+      "sequence": 3,
+      "turn": 2,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.007599999662488699,
+      "context_tokens": 419,
+      "reply_tokens": 5,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 4,
+      "turn": 2,
+      "kind": "finish",
+      "status": "done"
+    }
+  ]
+}

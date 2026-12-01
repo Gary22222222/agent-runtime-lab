@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "run_id": "bf9db29dc79b402f8474e3c7836cb7a4",
+  "task": "long-output-1",
+  "configuration": {
+    "model": "scripted",
+    "cache": "disabled",
+    "commit": "027f6e35a2b68d0414f0bb5e66928f576e024711",
+    "split": "dev",
+    "category": "long-output",
+    "variant": "enabled",
+    "provider_cost": null,
+    "mode": "auto",
+    "context_budget": 2000,
+    "token_budget": 400000,
+    "max_turns": 20,
+    "allow_flat_calls": true
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "turn": 1,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.021899992134422064,
+      "context_tokens": 345,
+      "reply_tokens": 14,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 2,
+      "turn": 1,
+      "kind": "tool",
+      "tool": "read_data",
+      "status": "ok",
+      "duration_ms": 2.0478999940678477,
+      "error_code": null
+    },
+    {
+      "sequence": 3,
+      "turn": 2,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.009399984264746308,
+      "context_tokens": 1193,
+      "reply_tokens": 2,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 4,
+      "turn": 2,
+      "kind": "finish",
+      "status": "done"
+    }
+  ]
+}

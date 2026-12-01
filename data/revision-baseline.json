@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "run_id": "df8a4443960642aba2593ab8e00f8697",
+  "task": "revision",
+  "configuration": {
+    "model": "recorded",
+    "cache": "off",
+    "variant": "baseline",
+    "mode": "auto",
+    "context_budget": 16000,
+    "token_budget": 400000,
+    "max_turns": 20,
+    "allow_flat_calls": true
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "turn": 1,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.021799991372972727,
+      "context_tokens": 370,
+      "reply_tokens": 16,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 2,
+      "turn": 1,
+      "kind": "tool",
+      "tool": "read_doc",
+      "status": "ok",
+      "duration_ms": 2.9747000080533326,
+      "error_code": null
+    },
+    {
+      "sequence": 3,
+      "turn": 2,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.007499998901039362,
+      "context_tokens": 407,
+      "reply_tokens": 5,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 4,
+      "turn": 2,
+      "kind": "finish",
+      "status": "done"
+    }
+  ]
+}

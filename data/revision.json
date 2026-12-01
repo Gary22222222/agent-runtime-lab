@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "run_id": "6fe0e6c7429b4484ab6c9e8512537708",
+  "task": "revision",
+  "configuration": {
+    "model": "recorded",
+    "cache": "off",
+    "mode": "auto",
+    "context_budget": 16000,
+    "token_budget": 400000,
+    "max_turns": 20,
+    "allow_flat_calls": true
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "turn": 1,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.022899999748915434,
+      "context_tokens": 370,
+      "reply_tokens": 16,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 2,
+      "turn": 1,
+      "kind": "tool",
+      "tool": "read_doc",
+      "status": "ok",
+      "duration_ms": 3.095799998845905,
+      "error_code": null,
+      "revision_ids": [
+        "update"
+      ]
+    },
+    {
+      "sequence": 3,
+      "turn": 2,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.02509998739697039,
+      "context_tokens": 427,
+      "reply_tokens": 16,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 4,
+      "turn": 2,
+      "kind": "tool",
+      "tool": "read_doc",
+      "status": "ok",
+      "duration_ms": 2.8571000148076564,
+      "error_code": null
+    },
+    {
+      "sequence": 5,
+      "turn": 3,
+      "kind": "model",
+      "status": "ok",
+      "duration_ms": 0.007599999662488699,
+      "context_tokens": 464,
+      "reply_tokens": 6,
+      "error_code": null,
+      "cached": null,
+      "provider_tokens": null
+    },
+    {
+      "sequence": 6,
+      "turn": 3,
+      "kind": "finish",
+      "status": "done"
+    }
+  ]
+}

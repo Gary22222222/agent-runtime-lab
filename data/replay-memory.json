@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "tools": [
+    {
+      "name": "remember",
+      "description": "remember",
+      "read_only": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "fact": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "fact"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "recall",
+      "description": "recall",
+      "read_only": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "request": "Update my synthetic reference code.",
+  "replies": [
+    "[[CALL]]{\"name\":\"remember\",\"input\":{\"fact\":\"Reference code LIME-82.\"}}[[/CALL]]",
+    "[[CALL]]{\"name\":\"recall\",\"input\":{\"query\":\"reference code\"}}[[/CALL]]",
+    "Current code: LIME-82."
+  ],
+  "observations": [
+    {
+      "name": "remember",
+      "args": {
+        "fact": "Reference code LIME-82."
+      },
+      "content": "Saved to persistent memory."
+    },
+    {
+      "name": "recall",
+      "args": {
+        "query": "reference code"
+      },
+      "content": "Reference code LIME-82."
+    }
+  ],
+  "expected": {
+    "status": "done",
+    "answer": "Current code: LIME-82.",
+    "calls": [
+      {
+        "name": "remember",
+        "args": {
+          "fact": "Reference code LIME-82."
+        }
+      },
+      {
+        "name": "recall",
+        "args": {
+          "query": "reference code"
+        }
+      }
+    ],
+    "outcomes": [
+      "ok",
+      "ok"
+    ]
+  }
+}

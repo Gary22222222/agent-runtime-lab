@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "tools": [
+    {
+      "name": "lookup",
+      "description": "lookup",
+      "read_only": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "key"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "request": "Find the Beacon record.",
+  "replies": [
+    "[[CALL]]{\"name\":\"lookup\",\"input\":",
+    "[[CALL]]{\"name\":\"lookup\",\"key\":\"Beacon\"}[[/CALL]]",
+    "Beacon was found."
+  ],
+  "observations": [
+    {
+      "name": "lookup",
+      "args": {
+        "key": "Beacon"
+      },
+      "content": "Beacon"
+    }
+  ],
+  "expected": {
+    "status": "done",
+    "answer": "Beacon was found.",
+    "calls": [
+      {
+        "name": "lookup",
+        "args": {
+          "key": "Beacon"
+        }
+      }
+    ],
+    "outcomes": [
+      "ok"
+    ]
+  }
+}
