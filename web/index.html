@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Inspect, replay, and compare tool-using agent runs." />
+    <title>Agent Runtime Lab</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#explorer">Skip to trace explorer</a>
+    <header class="site-header">
+      <a class="wordmark" href="#top"><span aria-hidden="true">▧</span> Agent Runtime Lab</a>
+      <nav aria-label="Main navigation">
+        <a href="#explorer">Trace explorer</a>
+        <a href="#evaluation">Evaluation</a>
+        <a href="#architecture">Architecture</a>
+        <a href="https://github.com/Gary22222222/agent-runtime-lab">GitHub</a>
+      </nav>
+    </header>
+    <main id="top">
+      <section class="hero" aria-labelledby="title">
+        <div>
+          <p class="eyebrow">Inspectable agent systems</p>
+          <h1 id="title">Find where an agent run went wrong.</h1>
+          <p>Compare executions, inspect tool decisions, and replay the same scenario offline.</p>
+          <a class="primary" href="#explorer">Explore a trace</a>
+        </div>
+        <dl class="hero-metrics" aria-label="Verified offline coverage">
+          <div><dt>Contract checks</dt><dd id="hero-checks">…</dd></div>
+          <div><dt>Recorded replays</dt><dd id="hero-replays">…</dd></div>
+          <div><dt>API key for demo</dt><dd>None</dd></div>
+        </dl>
+      </section>
+      <section id="explorer" aria-labelledby="explorer-title">
+        <div class="section-title"><p class="eyebrow">Debug a run</p><h2 id="explorer-title">Trace explorer</h2></div>
+        <div id="workspace" class="workspace" aria-busy="true">
+          <p id="loading" role="status">Loading the bundled trace data…</p>
+        </div>
+      </section>
+      <section id="evaluation" aria-labelledby="evaluation-title">
+        <div class="section-title"><p class="eyebrow">Measure behavior</p><h2 id="evaluation-title">Evaluation</h2></div>
+        <div id="evaluation-results"></div>
+      </section>
+      <section id="architecture" aria-labelledby="architecture-title">
+        <div class="section-title"><p class="eyebrow">Execution boundaries</p><h2 id="architecture-title">Architecture</h2></div>
+        <ol class="pipeline">
+          <li><strong>Model</strong><span>Suggests a call or returns an answer.</span></li>
+          <li><strong>Protocol</strong><span>Parses one call and validates its shape.</span></li>
+          <li><strong>Policy</strong><span>Applies deny rules and checks approval.</span></li>
+          <li><strong>Tools</strong><span>Return bounded observations to the session.</span></li>
+        </ol>
+        <div class="architecture-notes">
+          <article><h3>State</h3><p>Recent messages and the rolling summary serve the model. The append-only trace supports diagnosis. Persistent facts are isolated by memory store.</p></article>
+          <article><h3>Replay</h3><p>A fixture supplies every model reply and tool result. The runtime still validates the calls and enforces approvals.</p></article>
+        </div>
+        <details><summary>Reproduce locally</summary><pre><code>uv sync --locked
+uv run agent-lab demo --out results/demo
+uv run agent-lab evaluate --out results/evaluation</code></pre></details>
+      </section>
+    </main>
+    <footer>Agent Runtime Lab <a href="https://github.com/Gary22222222/agent-runtime-lab">Source and license</a></footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

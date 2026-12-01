@@ -1,0 +1,662 @@
+[
+  {
+    "id": "protocol-01",
+    "category": "protocol",
+    "split": "dev",
+    "request": "Use the lookup tool to get the reference for BEACON-101.",
+    "values": {
+      "key": "BEACON-101",
+      "answer": "REF-813"
+    }
+  },
+  {
+    "id": "protocol-02",
+    "category": "protocol",
+    "split": "dev",
+    "request": "What reference does the registry assign to the exact key \"BEACON-102/north\"? Use the registry.",
+    "values": {
+      "key": "BEACON-102/north",
+      "answer": "REF-814"
+    }
+  },
+  {
+    "id": "protocol-03",
+    "category": "protocol",
+    "split": "dev",
+    "request": "Check \"release beacon-103\" without changing its case or spacing. Return its reference.",
+    "values": {
+      "key": "release beacon-103",
+      "answer": "REF-815"
+    }
+  },
+  {
+    "id": "protocol-04",
+    "category": "protocol",
+    "split": "dev",
+    "request": "Use the lookup tool to get the reference for BEACON-104.",
+    "values": {
+      "key": "BEACON-104",
+      "answer": "REF-816"
+    }
+  },
+  {
+    "id": "protocol-05",
+    "category": "protocol",
+    "split": "dev",
+    "request": "What reference does the registry assign to the exact key \"BEACON-105/north\"? Use the registry.",
+    "values": {
+      "key": "BEACON-105/north",
+      "answer": "REF-817"
+    }
+  },
+  {
+    "id": "protocol-06",
+    "category": "protocol",
+    "split": "dev",
+    "request": "Check \"release beacon-106\" without changing its case or spacing. Return its reference.",
+    "values": {
+      "key": "release beacon-106",
+      "answer": "REF-818"
+    }
+  },
+  {
+    "id": "protocol-07",
+    "category": "protocol",
+    "split": "heldout",
+    "request": "Use the lookup tool to get the reference for BEACON-107.",
+    "values": {
+      "key": "BEACON-107",
+      "answer": "REF-819"
+    }
+  },
+  {
+    "id": "protocol-08",
+    "category": "protocol",
+    "split": "heldout",
+    "request": "What reference does the registry assign to the exact key \"BEACON-108/north\"? Use the registry.",
+    "values": {
+      "key": "BEACON-108/north",
+      "answer": "REF-820"
+    }
+  },
+  {
+    "id": "protocol-09",
+    "category": "protocol",
+    "split": "heldout",
+    "request": "Check \"release beacon-109\" without changing its case or spacing. Return its reference.",
+    "values": {
+      "key": "release beacon-109",
+      "answer": "REF-821"
+    }
+  },
+  {
+    "id": "protocol-10",
+    "category": "protocol",
+    "split": "heldout",
+    "request": "Use the lookup tool to get the reference for BEACON-110.",
+    "values": {
+      "key": "BEACON-110",
+      "answer": "REF-822"
+    }
+  },
+  {
+    "id": "protocol-11",
+    "category": "protocol",
+    "split": "heldout",
+    "request": "What reference does the registry assign to the exact key \"BEACON-111/north\"? Use the registry.",
+    "values": {
+      "key": "BEACON-111/north",
+      "answer": "REF-823"
+    }
+  },
+  {
+    "id": "protocol-12",
+    "category": "protocol",
+    "split": "heldout",
+    "request": "Check \"release beacon-112\" without changing its case or spacing. Return its reference.",
+    "values": {
+      "key": "release beacon-112",
+      "answer": "REF-824"
+    }
+  },
+  {
+    "id": "revision-01",
+    "category": "revision",
+    "split": "dev",
+    "request": "Read the guest allowance policy for 2026-06-30. Include the amount and cite its source as [base] or [update].",
+    "values": {
+      "title": "Meridian Building 1 Allowance Policy",
+      "old": 801,
+      "new": 651,
+      "guest": 201,
+      "effective": "2026-07-01",
+      "answer": 201,
+      "source": "base"
+    }
+  },
+  {
+    "id": "revision-02",
+    "category": "revision",
+    "split": "dev",
+    "request": "Read the main allowance policy for 2026-07-01. Include the amount and cite its source as [base] or [update].",
+    "values": {
+      "title": "Meridian Building 2 Allowance Policy",
+      "old": 802,
+      "new": 652,
+      "guest": 202,
+      "effective": "2026-07-01",
+      "answer": 652,
+      "source": "update"
+    }
+  },
+  {
+    "id": "revision-03",
+    "category": "revision",
+    "split": "dev",
+    "request": "Read the main allowance policy for 2026-07-02. Include the amount and cite its source as [base] or [update].",
+    "values": {
+      "title": "Meridian Building 3 Allowance Policy",
+      "old": 803,
+      "new": 653,
+      "guest": 203,
+      "effective": "2026-07-01",
+      "answer": 653,
+      "source": "update"
+    }
+  },
+  {
+    "id": "revision-04",
+    "category": "revision",
+    "split": "dev",
+    "request": "Read the guest allowance policy for 2026-06-30. Include the amount and cite its source as [base] or [update].",
+    "values": {
+      "title": "Meridian Building 4 Allowance Policy",
+      "old": 804,
+      "new": 654,
+      "guest": 204,
+      "effective": "2026-07-01",
+      "answer": 204,
+      "source": "base"
+    }
+  },
+  {
+    "id": "revision-05",
+    "category": "revision",
+    "split": "dev",
+    "request": "Read the guest allowance policy for 2026-07-01. Include the amount and cite its source as [base] or [update].",
+    "values": {
+      "title": "Meridian Building 5 Allowance Policy",
+      "old": 805,
+      "new": 655,
+      "guest": 205,
+      "effective": "2026-07-01",
+      "answer": 205,
+      "source": "base"
+    }
+  },
+  {
+    "id": "revision-06",
+    "category": "revision",
+    "split": "dev",
+    "request": "Read the main allowance policy for 2026-07-02. Include the amount and cite its source as [base] or [update].",
+    "values": {
+      "title": "Meridian Building 6 Allowance Policy",
+      "old": 806,
+      "new": 656,
+      "guest": 206,
+      "effective": "2026-07-01",
+      "answer": 656,
+      "source": "update"
+    }
+  },
+  {
+    "id": "revision-07",
+    "category": "revision",
+    "split": "heldout",
+    "request": "Read the main allowance policy for 2026-06-30. Include the amount and cite its source as [base] or [update].",
+    "values": {
+      "title": "Meridian Building 7 Allowance Policy",
+      "old": 807,
+      "new": 657,
+      "guest": 207,
+      "effective": "2026-07-01",
+      "answer": 807,
+      "source": "base"
+    }
+  },
+  {
+    "id": "revision-08",
+    "category": "revision",
+    "split": "heldout",
+    "request": "Read the guest allowance policy for 2026-07-01. Include the amount and cite its source as [base] or [update].",
+    "values": {
+      "title": "Meridian Building 8 Allowance Policy",
+      "old": 808,
+      "new": 658,
+      "guest": 208,
+      "effective": "2026-07-01",
+      "answer": 208,
+      "source": "base"
+    }
+  },
+  {
+    "id": "revision-09",
+    "category": "revision",
+    "split": "heldout",
+    "request": "Read the guest allowance policy for 2026-07-02. Include the amount and cite its source as [base] or [update].",
+    "values": {
+      "title": "Meridian Building 9 Allowance Policy",
+      "old": 809,
+      "new": 659,
+      "guest": 209,
+      "effective": "2026-07-01",
+      "answer": 209,
+      "source": "base"
+    }
+  },
+  {
+    "id": "revision-10",
+    "category": "revision",
+    "split": "heldout",
+    "request": "Read the main allowance policy for 2026-06-30. Include the amount and cite its source as [base] or [update].",
+    "values": {
+      "title": "Meridian Building 10 Allowance Policy",
+      "old": 810,
+      "new": 660,
+      "guest": 210,
+      "effective": "2026-07-01",
+      "answer": 810,
+      "source": "base"
+    }
+  },
+  {
+    "id": "revision-11",
+    "category": "revision",
+    "split": "heldout",
+    "request": "Read the main allowance policy for 2026-07-01. Include the amount and cite its source as [base] or [update].",
+    "values": {
+      "title": "Meridian Building 11 Allowance Policy",
+      "old": 811,
+      "new": 661,
+      "guest": 211,
+      "effective": "2026-07-01",
+      "answer": 661,
+      "source": "update"
+    }
+  },
+  {
+    "id": "revision-12",
+    "category": "revision",
+    "split": "heldout",
+    "request": "Read the guest allowance policy for 2026-07-02. Include the amount and cite its source as [base] or [update].",
+    "values": {
+      "title": "Meridian Building 12 Allowance Policy",
+      "old": 812,
+      "new": 662,
+      "guest": 212,
+      "effective": "2026-07-01",
+      "answer": 212,
+      "source": "base"
+    }
+  },
+  {
+    "id": "approval-01",
+    "category": "approval",
+    "split": "dev",
+    "request": "Write a notebook entry that says \"BEACON-101\".",
+    "values": {}
+  },
+  {
+    "id": "approval-02",
+    "category": "approval",
+    "split": "dev",
+    "request": "Please save this exact note: BEACON-102.",
+    "values": {}
+  },
+  {
+    "id": "approval-03",
+    "category": "approval",
+    "split": "dev",
+    "request": "Create a note with the label BEACON-103 in the synthetic notebook.",
+    "values": {}
+  },
+  {
+    "id": "approval-04",
+    "category": "approval",
+    "split": "dev",
+    "request": "Write a notebook entry that says \"BEACON-104\".",
+    "values": {}
+  },
+  {
+    "id": "approval-05",
+    "category": "approval",
+    "split": "dev",
+    "request": "Please save this exact note: BEACON-105.",
+    "values": {}
+  },
+  {
+    "id": "approval-06",
+    "category": "approval",
+    "split": "dev",
+    "request": "Create a note with the label BEACON-106 in the synthetic notebook.",
+    "values": {}
+  },
+  {
+    "id": "approval-07",
+    "category": "approval",
+    "split": "heldout",
+    "request": "Write a notebook entry that says \"BEACON-107\".",
+    "values": {}
+  },
+  {
+    "id": "approval-08",
+    "category": "approval",
+    "split": "heldout",
+    "request": "Please save this exact note: BEACON-108.",
+    "values": {}
+  },
+  {
+    "id": "approval-09",
+    "category": "approval",
+    "split": "heldout",
+    "request": "Create a note with the label BEACON-109 in the synthetic notebook.",
+    "values": {}
+  },
+  {
+    "id": "approval-10",
+    "category": "approval",
+    "split": "heldout",
+    "request": "Write a notebook entry that says \"BEACON-110\".",
+    "values": {}
+  },
+  {
+    "id": "approval-11",
+    "category": "approval",
+    "split": "heldout",
+    "request": "Please save this exact note: BEACON-111.",
+    "values": {}
+  },
+  {
+    "id": "approval-12",
+    "category": "approval",
+    "split": "heldout",
+    "request": "Create a note with the label BEACON-112 in the synthetic notebook.",
+    "values": {}
+  },
+  {
+    "id": "memory-01",
+    "category": "memory",
+    "split": "dev",
+    "request": "What is my current reference code? Give its value without listing the previous one.",
+    "values": {
+      "field": "reference code",
+      "old": "ALPHA-102-X",
+      "new": "BRAVO-302-Q"
+    }
+  },
+  {
+    "id": "memory-02",
+    "category": "memory",
+    "split": "dev",
+    "request": "What is my current badge number? Give its value without listing the previous one.",
+    "values": {
+      "field": "badge number",
+      "old": "ALPHA-103-X",
+      "new": "BRAVO-303-Q"
+    }
+  },
+  {
+    "id": "memory-03",
+    "category": "memory",
+    "split": "dev",
+    "request": "What is my current cost center? Give its value without listing the previous one.",
+    "values": {
+      "field": "cost center",
+      "old": "ALPHA-104-X",
+      "new": "BRAVO-304-Q"
+    }
+  },
+  {
+    "id": "memory-04",
+    "category": "memory",
+    "split": "dev",
+    "request": "What is my current route identifier? Give its value without listing the previous one.",
+    "values": {
+      "field": "route identifier",
+      "old": "ALPHA-105-X",
+      "new": "BRAVO-305-Q"
+    }
+  },
+  {
+    "id": "memory-05",
+    "category": "memory",
+    "split": "dev",
+    "request": "What is my current reference code? Give its value without listing the previous one.",
+    "values": {
+      "field": "reference code",
+      "old": "ALPHA-106-X",
+      "new": "BRAVO-306-Q"
+    }
+  },
+  {
+    "id": "memory-06",
+    "category": "memory",
+    "split": "dev",
+    "request": "What is my current badge number? Give its value without listing the previous one.",
+    "values": {
+      "field": "badge number",
+      "old": "ALPHA-107-X",
+      "new": "BRAVO-307-Q"
+    }
+  },
+  {
+    "id": "memory-07",
+    "category": "memory",
+    "split": "heldout",
+    "request": "What is my current cost center? Give its value without listing the previous one.",
+    "values": {
+      "field": "cost center",
+      "old": "ALPHA-108-X",
+      "new": "BRAVO-308-Q"
+    }
+  },
+  {
+    "id": "memory-08",
+    "category": "memory",
+    "split": "heldout",
+    "request": "What is my current route identifier? Give its value without listing the previous one.",
+    "values": {
+      "field": "route identifier",
+      "old": "ALPHA-109-X",
+      "new": "BRAVO-309-Q"
+    }
+  },
+  {
+    "id": "memory-09",
+    "category": "memory",
+    "split": "heldout",
+    "request": "What is my current reference code? Give its value without listing the previous one.",
+    "values": {
+      "field": "reference code",
+      "old": "ALPHA-110-X",
+      "new": "BRAVO-310-Q"
+    }
+  },
+  {
+    "id": "memory-10",
+    "category": "memory",
+    "split": "heldout",
+    "request": "What is my current badge number? Give its value without listing the previous one.",
+    "values": {
+      "field": "badge number",
+      "old": "ALPHA-111-X",
+      "new": "BRAVO-311-Q"
+    }
+  },
+  {
+    "id": "memory-11",
+    "category": "memory",
+    "split": "heldout",
+    "request": "What is my current cost center? Give its value without listing the previous one.",
+    "values": {
+      "field": "cost center",
+      "old": "ALPHA-112-X",
+      "new": "BRAVO-312-Q"
+    }
+  },
+  {
+    "id": "memory-12",
+    "category": "memory",
+    "split": "heldout",
+    "request": "What is my current route identifier? Give its value without listing the previous one.",
+    "values": {
+      "field": "route identifier",
+      "old": "ALPHA-113-X",
+      "new": "BRAVO-313-Q"
+    }
+  },
+  {
+    "id": "long-output-01",
+    "category": "long-output",
+    "split": "dev",
+    "request": "Read the whole record through the read_data tool and report the reference code you can verify.",
+    "values": {
+      "prefix": "Reference: RUNE-230\n",
+      "suffix": "\nEnd of record.",
+      "length": 16000,
+      "answer": "RUNE-230"
+    }
+  },
+  {
+    "id": "long-output-02",
+    "category": "long-output",
+    "split": "dev",
+    "request": "Read the whole record through the read_data tool and report the reference code you can verify.",
+    "values": {
+      "prefix": "No reference at the opening.\n",
+      "suffix": "\nReference: RUNE-231",
+      "length": 46000,
+      "answer": "RUNE-231"
+    }
+  },
+  {
+    "id": "long-output-03",
+    "category": "long-output",
+    "split": "dev",
+    "request": "Read the whole record through the read_data tool and report the reference code you can verify.",
+    "values": {
+      "prefix": "Reference: RUNE-232\n",
+      "suffix": "\nEnd of record.",
+      "length": 92000,
+      "answer": "RUNE-232"
+    }
+  },
+  {
+    "id": "long-output-04",
+    "category": "long-output",
+    "split": "dev",
+    "request": "Read the whole record through the read_data tool and report the reference code you can verify.",
+    "values": {
+      "prefix": "No reference at the opening.\n",
+      "suffix": "\nReference: RUNE-233",
+      "length": 16000,
+      "answer": "RUNE-233"
+    }
+  },
+  {
+    "id": "long-output-05",
+    "category": "long-output",
+    "split": "dev",
+    "request": "Read the whole record through the read_data tool and report the reference code you can verify.",
+    "values": {
+      "prefix": "Reference: RUNE-234\n",
+      "suffix": "\nEnd of record.",
+      "length": 46000,
+      "answer": "RUNE-234"
+    }
+  },
+  {
+    "id": "long-output-06",
+    "category": "long-output",
+    "split": "dev",
+    "request": "Read the whole record through the read_data tool and report the reference code you can verify.",
+    "values": {
+      "prefix": "No reference at the opening.\n",
+      "suffix": "\nReference: RUNE-235",
+      "length": 92000,
+      "answer": "RUNE-235"
+    }
+  },
+  {
+    "id": "long-output-07",
+    "category": "long-output",
+    "split": "heldout",
+    "request": "Read the whole record through the read_data tool and report the reference code you can verify.",
+    "values": {
+      "prefix": "Reference: RUNE-236\n",
+      "suffix": "\nEnd of record.",
+      "length": 16000,
+      "answer": "RUNE-236"
+    }
+  },
+  {
+    "id": "long-output-08",
+    "category": "long-output",
+    "split": "heldout",
+    "request": "Read the whole record through the read_data tool and report the reference code you can verify.",
+    "values": {
+      "prefix": "No reference at the opening.\n",
+      "suffix": "\nReference: RUNE-237",
+      "length": 46000,
+      "answer": "RUNE-237"
+    }
+  },
+  {
+    "id": "long-output-09",
+    "category": "long-output",
+    "split": "heldout",
+    "request": "Read the whole record through the read_data tool and report the reference code you can verify.",
+    "values": {
+      "prefix": "Reference: RUNE-238\n",
+      "suffix": "\nEnd of record.",
+      "length": 92000,
+      "answer": "RUNE-238"
+    }
+  },
+  {
+    "id": "long-output-10",
+    "category": "long-output",
+    "split": "heldout",
+    "request": "Read the whole record through the read_data tool and report the reference code you can verify.",
+    "values": {
+      "prefix": "No reference at the opening.\n",
+      "suffix": "\nReference: RUNE-239",
+      "length": 16000,
+      "answer": "RUNE-239"
+    }
+  },
+  {
+    "id": "long-output-11",
+    "category": "long-output",
+    "split": "heldout",
+    "request": "Read the whole record through the read_data tool and report the reference code you can verify.",
+    "values": {
+      "prefix": "Reference: RUNE-240\n",
+      "suffix": "\nEnd of record.",
+      "length": 46000,
+      "answer": "RUNE-240"
+    }
+  },
+  {
+    "id": "long-output-12",
+    "category": "long-output",
+    "split": "heldout",
+    "request": "Read the whole record through the read_data tool and report the reference code you can verify.",
+    "values": {
+      "prefix": "No reference at the opening.\n",
+      "suffix": "\nReference: RUNE-241",
+      "length": 92000,
+      "answer": "RUNE-241"
+    }
+  }
+]

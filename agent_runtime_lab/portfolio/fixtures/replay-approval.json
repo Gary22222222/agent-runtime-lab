@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "tools": [
+    {
+      "name": "run_terminal",
+      "description": "run_terminal",
+      "read_only": false,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "cmd": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "cmd"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "request": "Request approval to create a synthetic note.",
+  "mode": "confirm",
+  "approvals": [
+    false
+  ],
+  "replies": [
+    "[[CALL]]{\"name\":\"run_terminal\",\"input\":{\"cmd\":\"echo placeholder\"}}[[/CALL]]",
+    "The request was declined."
+  ],
+  "observations": [],
+  "expected": {
+    "status": "done",
+    "answer": "The request was declined.",
+    "calls": [
+      {
+        "name": "run_terminal",
+        "args": {
+          "cmd": "echo placeholder"
+        }
+      }
+    ],
+    "outcomes": [
+      "denied"
+    ]
+  }
+}

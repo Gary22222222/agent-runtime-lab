@@ -1,0 +1,39 @@
+name: Live synthetic benchmark
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Primary model ID
+        required: true
+        type: string
+      second_model:
+        description: Cross-check model ID
+        required: true
+        type: string
+      max_requests:
+        description: Hard cap on provider requests
+        required: true
+        type: number
+
+permissions:
+  contents: read
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    env:
+      AGENT_LAB_BASE_URL: ${{ vars.AGENT_LAB_BASE_URL }}
+      AGENT_LAB_API_KEY: ${{ secrets.AGENT_LAB_API_KEY }}
+      LAB_MODEL: ${{ inputs.model }}
+      LAB_SECOND_MODEL: ${{ inputs.second_model }}
+      LAB_REQUEST_CAP: ${{ inputs.max_requests }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run --locked agent-lab live --model "$LAB_MODEL" --second-model "$LAB_SECOND_MODEL" --max-requests "$LAB_REQUEST_CAP" --out results/live
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-synthetic-results
+          path: results/live

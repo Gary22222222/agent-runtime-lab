@@ -1,0 +1,13 @@
+.venv/
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+test-results/
+playwright-report/
+results/
+web/public/data/

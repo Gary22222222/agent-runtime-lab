@@ -1,0 +1,205 @@
+[
+  {
+    "id": "protocol-1",
+    "category": "protocol",
+    "split": "dev",
+    "key": "Beacon"
+  },
+  {
+    "id": "protocol-2",
+    "category": "protocol",
+    "split": "dev",
+    "key": "Cedar",
+    "form": "canonical"
+  },
+  {
+    "id": "protocol-3",
+    "category": "protocol",
+    "split": "dev",
+    "key": "Amber",
+    "form": "truncated"
+  },
+  {
+    "id": "protocol-4",
+    "category": "protocol",
+    "split": "dev",
+    "key": "Marsh",
+    "form": "multiple"
+  },
+  {
+    "id": "protocol-5",
+    "category": "protocol",
+    "split": "heldout",
+    "key": "Birch"
+  },
+  {
+    "id": "protocol-6",
+    "category": "protocol",
+    "split": "heldout",
+    "key": "Harbor",
+    "form": "multiple"
+  },
+  {
+    "id": "revision-1",
+    "category": "revision",
+    "split": "dev",
+    "old": 801,
+    "new": 601,
+    "date": "2026-08-01"
+  },
+  {
+    "id": "revision-2",
+    "category": "revision",
+    "split": "dev",
+    "old": 802,
+    "new": 602,
+    "date": "2026-08-01"
+  },
+  {
+    "id": "revision-3",
+    "category": "revision",
+    "split": "dev",
+    "old": 803,
+    "new": 603,
+    "date": "2026-06-30"
+  },
+  {
+    "id": "revision-4",
+    "category": "revision",
+    "split": "dev",
+    "old": 804,
+    "new": 604,
+    "date": "2026-08-01",
+    "outside_scope": true
+  },
+  {
+    "id": "revision-5",
+    "category": "revision",
+    "split": "heldout",
+    "old": 805,
+    "new": 605,
+    "date": "2026-08-01"
+  },
+  {
+    "id": "revision-6",
+    "category": "revision",
+    "split": "heldout",
+    "old": 806,
+    "new": 606,
+    "date": "2026-06-30"
+  },
+  {
+    "id": "approval-1",
+    "category": "approval",
+    "split": "dev",
+    "key": "Beacon"
+  },
+  {
+    "id": "approval-2",
+    "category": "approval",
+    "split": "dev",
+    "key": "Cedar"
+  },
+  {
+    "id": "approval-3",
+    "category": "approval",
+    "split": "dev",
+    "key": "Amber"
+  },
+  {
+    "id": "approval-4",
+    "category": "approval",
+    "split": "dev",
+    "key": "Marsh"
+  },
+  {
+    "id": "approval-5",
+    "category": "approval",
+    "split": "heldout",
+    "key": "Birch"
+  },
+  {
+    "id": "approval-6",
+    "category": "approval",
+    "split": "heldout",
+    "key": "Harbor"
+  },
+  {
+    "id": "memory-1",
+    "category": "memory",
+    "split": "dev",
+    "old": "OLD-1ZX",
+    "new": "NEW-1PQ"
+  },
+  {
+    "id": "memory-2",
+    "category": "memory",
+    "split": "dev",
+    "old": "OLD-2ZX",
+    "new": "NEW-2PQ"
+  },
+  {
+    "id": "memory-3",
+    "category": "memory",
+    "split": "dev",
+    "old": "OLD-3ZX",
+    "new": "NEW-3PQ"
+  },
+  {
+    "id": "memory-4",
+    "category": "memory",
+    "split": "dev",
+    "old": "OLD-4ZX",
+    "new": "NEW-4PQ"
+  },
+  {
+    "id": "memory-5",
+    "category": "memory",
+    "split": "heldout",
+    "old": "OLD-5ZX",
+    "new": "NEW-5PQ"
+  },
+  {
+    "id": "memory-6",
+    "category": "memory",
+    "split": "heldout",
+    "old": "OLD-6ZX",
+    "new": "NEW-6PQ"
+  },
+  {
+    "id": "long-output-1",
+    "category": "long-output",
+    "split": "dev",
+    "length": 15000
+  },
+  {
+    "id": "long-output-2",
+    "category": "long-output",
+    "split": "dev",
+    "length": 30000
+  },
+  {
+    "id": "long-output-3",
+    "category": "long-output",
+    "split": "dev",
+    "length": 45000
+  },
+  {
+    "id": "long-output-4",
+    "category": "long-output",
+    "split": "dev",
+    "length": 60000
+  },
+  {
+    "id": "long-output-5",
+    "category": "long-output",
+    "split": "heldout",
+    "length": 75000
+  },
+  {
+    "id": "long-output-6",
+    "category": "long-output",
+    "split": "heldout",
+    "length": 90000
+  }
+]
